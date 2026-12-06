@@ -60,7 +60,7 @@
     "react-native-webview": "13.6.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.24.0",
+    "@babel/core": "^8.1.5",
     "@react-native/babel-preset": "0.73.21",
     "@tarojs/cli": "4.3.0",
     "@tarojs/components": "4.3.0",
